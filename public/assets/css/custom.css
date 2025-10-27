@@ -1,0 +1,11 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-brand {
+    color: #0d6efd;
+}
+
+.card {
+    border-radius: 0.75rem;
+}

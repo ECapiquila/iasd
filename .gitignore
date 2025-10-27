@@ -1,0 +1,17 @@
+/public/uploads/*
+!/public/uploads/profiles/
+!/public/uploads/profiles/.gitkeep
+!/public/uploads/posts/
+!/public/uploads/posts/.gitkeep
+!/public/uploads/stories/
+!/public/uploads/stories/.gitkeep
+!/public/uploads/reels/
+!/public/uploads/reels/.gitkeep
+!/public/uploads/donations/
+!/public/uploads/donations/.gitkeep
+!/public/uploads/receipts/
+!/public/uploads/receipts/.gitkeep
+!/public/uploads/courses/
+!/public/uploads/courses/.gitkeep
+/logs/*.log
+!.gitignore
